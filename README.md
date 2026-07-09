@@ -83,7 +83,7 @@ CPI:         1.069                  (每指令周期数)
 
 ```
 gem5-cache-simulation/
-├── 20243001057 林锋 仿真日志/       # 全部 27 组仿真结果
+├── simulation_results/       # 全部 27 组仿真结果
 │   ├── bzip2_atomic/               # bzip2 × AtomicSimpleCPU 基准
 │   │   ├── config.ini              # 完整 Gem5 配置参数
 │   │   ├── stats.txt               # 仿真统计数据（CPI、命中率等）

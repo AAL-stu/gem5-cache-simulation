@@ -21,7 +21,7 @@ ehthumbs.db
 计组课设报告_v2*.docx
 计组课设报告_v2*.pdf
 计算机组成原理课设报告.pdf
-20243001057*.pdf
+*.pdf
 gem5-cache-simulation.pdf
 课程设计要求和评分标准2026*.docx
 课程设计要求和评分标准2026*.pdf
@@ -41,12 +41,12 @@ gem5编译安装及运行示例.pdf
 日志/
 
 # ========== 仿真日志：排除所有 debug.log，再选择性保留 ==========
-20243001057 林锋 仿真日志/**/debug.log
+simulation_results/**/debug.log
 
 # 保留 atomic + o3 模式的 6 个 debug.log（bzip2/mcf/hmmer 各 2 个）
-!20243001057 林锋 仿真日志/bzip2_atomic/debug.log
-!20243001057 林锋 仿真日志/bzip2_o3_baseline/debug.log
-!20243001057 林锋 仿真日志/mcf_atomic/debug.log
-!20243001057 林锋 仿真日志/mcf_o3_baseline/debug.log
-!20243001057 林锋 仿真日志/hmmer_atomic/debug.log
-!20243001057 林锋 仿真日志/hmmer_o3_baseline/debug.log
+!simulation_results/bzip2_atomic/debug.log
+!simulation_results/bzip2_o3_baseline/debug.log
+!simulation_results/mcf_atomic/debug.log
+!simulation_results/mcf_o3_baseline/debug.log
+!simulation_results/hmmer_atomic/debug.log
+!simulation_results/hmmer_o3_baseline/debug.log
