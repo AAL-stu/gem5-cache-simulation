@@ -1,0 +1,52 @@
+# ========== IDE ==========
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.project
+.classpath
+.vscode/
+*.swp
+*.swo
+*~
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ========== 课设报告（PDF/DOCX/PPT） ==========
+计组课设报告_v2*.docx
+计组课设报告_v2*.pdf
+计算机组成原理课设报告.pdf
+20243001057*.pdf
+gem5-cache-simulation.pdf
+课程设计要求和评分标准2026*.docx
+课程设计要求和评分标准2026*.pdf
+信息安全基础-课程论文 封面_格式.docx
+1体系结构模拟器*.pdf
+gem5编译安装及运行示例.pdf
+
+# ========== 答辩PPT ==========
+计组答辩PPT-speaker-output/
+计组答辩PPT*.pptx
+
+# ========== 压缩包 ==========
+*.zip
+
+# ========== 杂项文档 ==========
+接力prompt_给下一个AI.md
+日志/
+
+# ========== 仿真日志：排除所有 debug.log，再选择性保留 ==========
+20243001057 林锋 仿真日志/**/debug.log
+
+# 保留 atomic + o3 模式的 6 个 debug.log（bzip2/mcf/hmmer 各 2 个）
+!20243001057 林锋 仿真日志/bzip2_atomic/debug.log
+!20243001057 林锋 仿真日志/bzip2_o3_baseline/debug.log
+!20243001057 林锋 仿真日志/mcf_atomic/debug.log
+!20243001057 林锋 仿真日志/mcf_o3_baseline/debug.log
+!20243001057 林锋 仿真日志/hmmer_atomic/debug.log
+!20243001057 林锋 仿真日志/hmmer_o3_baseline/debug.log
